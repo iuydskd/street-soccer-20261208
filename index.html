@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>街头足球 · Street Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="scoreboard">
+    <div class="team blue-team">
+      <span class="dot"></span>
+      <span class="team-name">蓝队 BLUE</span>
+      <span id="score-blue" class="score">0</span>
+    </div>
+    <div id="clock-wrap">
+      <div id="clock">02:00</div>
+      <div id="phase">上半场 · 街头足球</div>
+    </div>
+    <div class="team red-team">
+      <span id="score-red" class="score">0</span>
+      <span class="team-name">红队 RED</span>
+      <span class="dot"></span>
+    </div>
+  </header>
+
+  <div id="pitch-wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="overlay" class="hidden">
+      <div id="overlay-card">
+        <div id="overlay-title">街头足球</div>
+        <div id="overlay-sub">STREET SOCCER · 5 v 5</div>
+        <div id="overlay-body"></div>
+        <button id="overlay-btn">开始比赛</button>
+        <div id="overlay-hint">WASD / 方向键移动 · 空格射门 · 点击鼠标射门 / 移动 · P 暂停</div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="controls">
+    <button id="btn-pause">⏸ 暂停 (P)</button>
+    <button id="btn-restart">↻ 重新开始</button>
+    <span id="help">控制最近的蓝队球员：<b>WASD / 方向键</b> 移动，<b>空格</b> 射门，<b>鼠标点击</b> 朝点击处射门（持球时）或跑向点击处。先开球的是蓝队。</span>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
